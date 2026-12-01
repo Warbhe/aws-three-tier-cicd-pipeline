@@ -14,6 +14,8 @@ AWS services such as CloudFront, Route 53, Application Load Balancer, EC2, RDS M
 <img width="800" height="417" alt="proj" src="https://github.com/user-attachments/assets/8d0fac00-ca4c-419c-a2c6-c1d0ebef6331" />
 
 
+
+
 🎯 Project Objectives
 
 -Design a highly available AWS infrastructure.
@@ -24,6 +26,8 @@ AWS services such as CloudFront, Route 53, Application Load Balancer, EC2, RDS M
 -Configure a highly available MySQL database using Amazon RDS.
 -Monitor application health and infrastructure using CloudWatch.
 -Implement scalability and fault tolerance across multiple Availability Zones.
+
+
 
 🔄 Application Traffic Flow Steps
 
@@ -46,6 +50,8 @@ AWS services such as CloudFront, Route 53, Application Load Balancer, EC2, RDS M
     - configuring AWS CodePipeline for Web/Presentation Tier.
 12. Setup HTTPS
 13. Setup Route53  
+
+
 
 
 👨‍💻 Conclusion
