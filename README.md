@@ -9,4 +9,11 @@ The architecture uses multiple Availability Zones to provide high availability a
 AWS services such as CloudFront, Route 53, Application Load Balancer, EC2, RDS MySQL, ACM, and CloudWatch are used to build a reliable cloud infrastructure.
 
 🏗️ Architecture Diagram
+
+
+
 <img width="800" height="417" alt="proj" src="https://github.com/user-attachments/assets/8d0fac00-ca4c-419c-a2c6-c1d0ebef6331" />
+
+
+
+
